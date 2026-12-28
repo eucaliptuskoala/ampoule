@@ -1,0 +1,44 @@
+Who cleans up|after a crash?
+Imagine an A I agent starts a build. Halfway through, the program that launched it disappears. What happens to the container? I built Ampoule to find out.
+
+Who owns cleanup?
+In Architect, the coordinator asks Docker to create a temporary workspace. The agent can write files there, run a build, and collect the result. Then the coordinator asks Docker to remove the workspace. That last step caught my attention.
+
+My prediction
+I expected every container to disappear after an explicit removal request. But if the coordinator died before making that request, I thought Docker might still have the container two seconds later. I tested those cases separately.
+
+A repeatable test
+I took the existing Docker adapter from Architect and put it behind a common interface. For the experiment, I replaced the live agent with a fixed Python workload. That way, each session starts with the same code and the same container image.
+
+The ordinary path
+I started twenty fresh containers. In each one, I ran the build twice, checked the output, and requested removal. An independent check then looked up the container by its identifier. All twenty were gone.
+
+Inside one session
+Each line here connects two builds in the same workspace. In every pair, the second build finished sooner. The median fell from about seventy nine milliseconds to thirty eight. Starting the workspace alone took about a hundred and four milliseconds.
+
+Does that hold for Java?
+I repeated the experiment with a small Java project called Solen. In twenty new workspaces, I ran two clean Gradle builds each. I disabled the build cache and checked that the compiler actually ran. Then I timed the application separately.
+
+Where time changed
+The second build was faster in every pair. The typical saving was about a quarter of a second. Running the application again saved less than a millisecond at the median. For this project, most of the difference came from building it.
+
+A timing caveat
+I always ran the two builds in the same order. Cleaning the output directory still leaves other files in the workspace. So I can measure the difference between runs, but I cannot say which part of the system caused it.
+
+The missing step
+Back in the Python experiment, I interrupted the coordinator while the container still existed. A separate observer waited two seconds and asked Docker for the same identifier. This time nobody had sent the usual removal request.
+
+Three out of three
+Docker still had a record of the container in all three trials. That tells me the workspace survived the coordinator at the two second check. It says nothing about how long it would have stayed there, or whether the build was still running.
+
+Why did all 23 pass?
+At first glance, the report looks perfect. Twenty three successful trials. But success here means the experiment completed. In the three crash trials, the observer recorded the result, removed the containers, and verified that they were gone.
+
+What I would change
+My recommendation for Architect is to give each workspace an expiry time. A separate cleanup process can then find expired workspaces and remove them, even when the original coordinator is gone. I would also enforce command deadlines in the sandbox manager.
+
+The next test
+I would repeat the same failures with that cleanup process enabled, measure how long recovery takes, and check that active sessions stay untouched. Then I would compare startup times against this baseline. Three crashes on one laptop are a starting point.
+
+Who cleans up?
+My main lesson was that a successful build and a successful recovery are two different things. If the coordinator can disappear, something else has to own cleanup.

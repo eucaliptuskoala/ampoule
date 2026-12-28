@@ -1,0 +1,1 @@
+I started twenty fresh containers. In each one, I ran the build twice, checked the output, and requested removal. An independent check then looked up the container by its identifier. All twenty were gone.

@@ -1,0 +1,1 @@
+I expected every container to disappear after an explicit removal request. But if the coordinator died before making that request, I thought Docker might still have the container two seconds later. I tested those cases separately.

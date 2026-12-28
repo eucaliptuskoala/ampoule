@@ -1,0 +1,1 @@
+In Architect, the coordinator asks Docker to create a temporary workspace. The agent can write files there, run a build, and collect the result. Then the coordinator asks Docker to remove the workspace. That last step caught my attention.

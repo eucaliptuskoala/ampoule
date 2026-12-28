@@ -1,0 +1,1 @@
+I would repeat the same failures with that cleanup process enabled, measure how long recovery takes, and check that active sessions stay untouched. Then I would compare startup times against this baseline. Three crashes on one laptop are a starting point.

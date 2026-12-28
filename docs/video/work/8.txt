@@ -1,0 +1,1 @@
+The second build was faster in every pair. The typical saving was about a quarter of a second. Running the application again saved less than a millisecond at the median. For this project, most of the difference came from building it.

@@ -1,0 +1,1 @@
+I repeated the experiment with a small Java project called Solen. In twenty new workspaces, I ran two clean Gradle builds each. I disabled the build cache and checked that the compiler actually ran. Then I timed the application separately.

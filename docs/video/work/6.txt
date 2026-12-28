@@ -1,0 +1,1 @@
+Each line here connects two builds in the same workspace. In every pair, the second build finished sooner. The median fell from about seventy nine milliseconds to thirty eight. Starting the workspace alone took about a hundred and four milliseconds.

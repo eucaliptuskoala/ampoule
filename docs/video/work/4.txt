@@ -1,0 +1,1 @@
+I took the existing Docker adapter from Architect and put it behind a common interface. For the experiment, I replaced the live agent with a fixed Python workload. That way, each session starts with the same code and the same container image.

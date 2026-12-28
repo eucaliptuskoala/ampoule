@@ -1,0 +1,1 @@
+My main lesson was that a successful build and a successful recovery are two different things. If the coordinator can disappear, something else has to own cleanup.

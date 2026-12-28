@@ -1,0 +1,21 @@
+Ampoule — silent master, 1920 × 1080, 24 fps
+Voiceover cue sheet • mm:ss • leave a little space at each cut
+
+00:00–00:25   01  Where it started
+00:25–00:55   02  The problem
+00:55–01:24   03  Introducing Ampoule
+01:24–01:59   04  Designing the experiment
+01:59–02:41   05  Measuring performance
+  02:17   Python pairs
+  02:21   Startup
+  02:25   Execution times
+  02:33   Java and Gradle
+02:41–03:15   06  Simulating failure
+  02:49   Worker crash
+  02:57   Two-second check
+  03:03   Three out of three
+  03:11   Observer cleanup
+03:15–03:58   07  What I learned
+  03:27   Proposed improvements
+  03:48   Closing title
+  03:51   Cleanup must survive the coordinator.

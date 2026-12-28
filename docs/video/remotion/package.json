@@ -1,0 +1,22 @@
+{
+  "name": "ampoule-video",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.jsx",
+  "scripts": {
+    "start": "remotion studio index.jsx",
+    "render": "remotion render index.jsx Cleanup out/Cleanup.mp4",
+    "prerender": "cp ../Ampoule.mp4 public/Ampoule.mp4",
+    "prestart": "cp ../Ampoule.mp4 public/Ampoule.mp4",
+    "film": "remotion render film.jsx Ampoule ../Ampoule-Silent.mp4 --muted --concurrency=6",
+    "preview": "remotion studio film.jsx"
+  },
+  "keywords": [],
+  "author": "",
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  }
+}

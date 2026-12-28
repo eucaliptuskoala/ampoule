@@ -1,0 +1,1 @@
+Imagine an A I agent starts a build. Halfway through, the program that launched it disappears. What happens to the container? I built Ampoule to find out.

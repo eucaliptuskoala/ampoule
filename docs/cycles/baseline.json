@@ -1,0 +1,619 @@
+{
+  "utc": "2026-12-12T20:49:06.556232+00:00",
+  "image": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "digests": [
+    "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+  ],
+  "engine": {
+    "ServerVersion": "29.10.1",
+    "Architecture": "aarch64",
+    "NCPU": 14,
+    "MemTotal": 16745230336,
+    "OperatingSystem": "Docker Desktop"
+  },
+  "rows": [
+    {
+      "start_ms": 147.957,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 13668352,
+        "cpu_ns": 23635000
+      },
+      "first_ms": 82.258,
+      "warm_ms": 38.136,
+      "after": {
+        "memory_bytes": 15888384,
+        "cpu_ns": 119651000
+      },
+      "delay_ms": 324.272,
+      "delay_exit": 0,
+      "guard_ms": 138.411,
+      "guard_exit": 124,
+      "destroy_ms": 83.111,
+      "removed": true
+    },
+    {
+      "start_ms": 102.557,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 2285568,
+        "cpu_ns": 22097000
+      },
+      "first_ms": 74.52,
+      "warm_ms": 40.431,
+      "after": {
+        "memory_bytes": 3379200,
+        "cpu_ns": 115251000
+      },
+      "delay_ms": 328.227,
+      "delay_exit": 0,
+      "guard_ms": 139.213,
+      "guard_exit": 124,
+      "destroy_ms": 86.013,
+      "removed": true
+    },
+    {
+      "start_ms": 101.11,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 7036928,
+        "cpu_ns": 20719000
+      },
+      "first_ms": 72.499,
+      "warm_ms": 35.148,
+      "after": {
+        "memory_bytes": 10080256,
+        "cpu_ns": 108701000
+      },
+      "delay_ms": 328.004,
+      "delay_exit": 0,
+      "guard_ms": 143.502,
+      "guard_exit": 124,
+      "destroy_ms": 92.091,
+      "removed": true
+    },
+    {
+      "start_ms": 102.062,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 7032832,
+        "cpu_ns": 21461000
+      },
+      "first_ms": 72.891,
+      "warm_ms": 36.646,
+      "after": {
+        "memory_bytes": 3072000,
+        "cpu_ns": 108298000
+      },
+      "delay_ms": 330.392,
+      "delay_exit": 0,
+      "guard_ms": 137.565,
+      "guard_exit": 124,
+      "destroy_ms": 76.446,
+      "removed": true
+    },
+    {
+      "start_ms": 99.501,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 9383936,
+        "cpu_ns": 21475000
+      },
+      "first_ms": 72.787,
+      "warm_ms": 37.217,
+      "after": {
+        "memory_bytes": 10924032,
+        "cpu_ns": 112020000
+      },
+      "delay_ms": 326.768,
+      "delay_exit": 0,
+      "guard_ms": 142.585,
+      "guard_exit": 124,
+      "destroy_ms": 86.73,
+      "removed": true
+    },
+    {
+      "start_ms": 95.447,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 8876032,
+        "cpu_ns": 21601000
+      },
+      "first_ms": 72.051,
+      "warm_ms": 35.249,
+      "after": {
+        "memory_bytes": 10661888,
+        "cpu_ns": 109670000
+      },
+      "delay_ms": 330.36,
+      "delay_exit": 0,
+      "guard_ms": 138.814,
+      "guard_exit": 124,
+      "destroy_ms": 83.769,
+      "removed": true
+    },
+    {
+      "start_ms": 101.49,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 7307264,
+        "cpu_ns": 20580000
+      },
+      "first_ms": 73.837,
+      "warm_ms": 37.632,
+      "after": {
+        "memory_bytes": 4222976,
+        "cpu_ns": 110907000
+      },
+      "delay_ms": 331.884,
+      "delay_exit": 0,
+      "guard_ms": 141.922,
+      "guard_exit": 124,
+      "destroy_ms": 76.376,
+      "removed": true
+    },
+    {
+      "start_ms": 100.944,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 2658304,
+        "cpu_ns": 21482000
+      },
+      "first_ms": 72.372,
+      "warm_ms": 34.775,
+      "after": {
+        "memory_bytes": 3698688,
+        "cpu_ns": 108699000
+      },
+      "delay_ms": 331.539,
+      "delay_exit": 0,
+      "guard_ms": 142.585,
+      "guard_exit": 124,
+      "destroy_ms": 79.835,
+      "removed": true
+    },
+    {
+      "start_ms": 96.828,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 11325440,
+        "cpu_ns": 20802000
+      },
+      "first_ms": 72.458,
+      "warm_ms": 36.046,
+      "after": {
+        "memory_bytes": 3616768,
+        "cpu_ns": 107886000
+      },
+      "delay_ms": 326.356,
+      "delay_exit": 0,
+      "guard_ms": 141.343,
+      "guard_exit": 124,
+      "destroy_ms": 95.108,
+      "removed": true
+    },
+    {
+      "start_ms": 101.725,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 2691072,
+        "cpu_ns": 20994000
+      },
+      "first_ms": 72.052,
+      "warm_ms": 36.785,
+      "after": {
+        "memory_bytes": 3854336,
+        "cpu_ns": 109665000
+      },
+      "delay_ms": 332.412,
+      "delay_exit": 0,
+      "guard_ms": 133.133,
+      "guard_exit": 124,
+      "destroy_ms": 84.401,
+      "removed": true
+    },
+    {
+      "start_ms": 97.377,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 6537216,
+        "cpu_ns": 20393000
+      },
+      "first_ms": 72.587,
+      "warm_ms": 33.453,
+      "after": {
+        "memory_bytes": 3387392,
+        "cpu_ns": 105884000
+      },
+      "delay_ms": 329.335,
+      "delay_exit": 0,
+      "guard_ms": 139.911,
+      "guard_exit": 124,
+      "destroy_ms": 86.433,
+      "removed": true
+    },
+    {
+      "start_ms": 104.824,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 9211904,
+        "cpu_ns": 20683000
+      },
+      "first_ms": 72.392,
+      "warm_ms": 34.994,
+      "after": {
+        "memory_bytes": 3837952,
+        "cpu_ns": 107563000
+      },
+      "delay_ms": 331.727,
+      "delay_exit": 0,
+      "guard_ms": 140.947,
+      "guard_exit": 124,
+      "destroy_ms": 80.421,
+      "removed": true
+    },
+    {
+      "start_ms": 99.664,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 9641984,
+        "cpu_ns": 21240000
+      },
+      "first_ms": 71.666,
+      "warm_ms": 34.868,
+      "after": {
+        "memory_bytes": 4001792,
+        "cpu_ns": 107739000
+      },
+      "delay_ms": 333.651,
+      "delay_exit": 0,
+      "guard_ms": 143.022,
+      "guard_exit": 124,
+      "destroy_ms": 92.702,
+      "removed": true
+    },
+    {
+      "start_ms": 99.059,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 2920448,
+        "cpu_ns": 20768000
+      },
+      "first_ms": 72.828,
+      "warm_ms": 37.912,
+      "after": {
+        "memory_bytes": 3321856,
+        "cpu_ns": 109903000
+      },
+      "delay_ms": 331.608,
+      "delay_exit": 0,
+      "guard_ms": 136.473,
+      "guard_exit": 124,
+      "destroy_ms": 71.447,
+      "removed": true
+    },
+    {
+      "start_ms": 97.847,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 9494528,
+        "cpu_ns": 20693000
+      },
+      "first_ms": 78.154,
+      "warm_ms": 45.528,
+      "after": {
+        "memory_bytes": 4415488,
+        "cpu_ns": 121322000
+      },
+      "delay_ms": 320.549,
+      "delay_exit": 0,
+      "guard_ms": 121.866,
+      "guard_exit": 124,
+      "destroy_ms": 78.279,
+      "removed": true
+    },
+    {
+      "start_ms": 111.512,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 9195520,
+        "cpu_ns": 20210000
+      },
+      "first_ms": 77.751,
+      "warm_ms": 36.464,
+      "after": {
+        "memory_bytes": 3690496,
+        "cpu_ns": 113213000
+      },
+      "delay_ms": 326.453,
+      "delay_exit": 0,
+      "guard_ms": 120.402,
+      "guard_exit": 124,
+      "destroy_ms": 75.739,
+      "removed": true
+    },
+    {
+      "start_ms": 105.784,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 11571200,
+        "cpu_ns": 20752000
+      },
+      "first_ms": 74.172,
+      "warm_ms": 35.053,
+      "after": {
+        "memory_bytes": 4280320,
+        "cpu_ns": 108889000
+      },
+      "delay_ms": 329.222,
+      "delay_exit": 0,
+      "guard_ms": 139.137,
+      "guard_exit": 124,
+      "destroy_ms": 85.43,
+      "removed": true
+    },
+    {
+      "start_ms": 101.777,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 2527232,
+        "cpu_ns": 21469000
+      },
+      "first_ms": 71.52,
+      "warm_ms": 34.732,
+      "after": {
+        "memory_bytes": 3129344,
+        "cpu_ns": 107435000
+      },
+      "delay_ms": 329.715,
+      "delay_exit": 0,
+      "guard_ms": 142.91,
+      "guard_exit": 124,
+      "destroy_ms": 76.836,
+      "removed": true
+    },
+    {
+      "start_ms": 96.958,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 11472896,
+        "cpu_ns": 20724000
+      },
+      "first_ms": 71.924,
+      "warm_ms": 35.553,
+      "after": {
+        "memory_bytes": 10534912,
+        "cpu_ns": 108123000
+      },
+      "delay_ms": 329.281,
+      "delay_exit": 0,
+      "guard_ms": 135.697,
+      "guard_exit": 124,
+      "destroy_ms": 78.291,
+      "removed": true
+    },
+    {
+      "start_ms": 100.603,
+      "settings": {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      },
+      "idle": {
+        "memory_bytes": 7589888,
+        "cpu_ns": 20079000
+      },
+      "first_ms": 72.144,
+      "warm_ms": 34.836,
+      "after": {
+        "memory_bytes": 10338304,
+        "cpu_ns": 106483000
+      },
+      "delay_ms": 328.035,
+      "delay_exit": 0,
+      "guard_ms": 140.818,
+      "guard_exit": 124,
+      "destroy_ms": 82.288,
+      "removed": true
+    }
+  ],
+  "summary": {
+    "start_ms": {
+      "median": 101.027,
+      "p95": 113.33425
+    },
+    "first_ms": {
+      "median": 72.543,
+      "p95": 78.3592
+    },
+    "warm_ms": {
+      "median": 35.799499999999995,
+      "p95": 40.68585
+    },
+    "destroy_ms": {
+      "median": 82.6995,
+      "p95": 92.8223
+    }
+  },
+  "orphans_at_2s": [
+    true,
+    true,
+    true
+  ]
+}

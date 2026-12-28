@@ -1,0 +1,1 @@
+Docker still had a record of the container in all three trials. That tells me the workspace survived the coordinator at the two second check. It says nothing about how long it would have stayed there, or whether the build was still running.

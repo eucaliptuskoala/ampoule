@@ -1,0 +1,1 @@
+My recommendation for Architect is to give each workspace an expiry time. A separate cleanup process can then find expired workspaces and remove them, even when the original coordinator is gone. I would also enforce command deadlines in the sandbox manager.

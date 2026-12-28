@@ -1,0 +1,1 @@
+Back in the Python experiment, I interrupted the coordinator while the container still existed. A separate observer waited two seconds and asked Docker for the same identifier. This time nobody had sent the usual removal request.
