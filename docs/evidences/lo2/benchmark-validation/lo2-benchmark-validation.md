@@ -37,6 +37,8 @@ A command can return exit code 0 even when Gradle skips compilation. A JAR can a
 
 The following parameterised pytest test gives the first build and execution valid responses. It then injects three different outcomes into the repeat. Two return exit code 0. The assertions require the engine to identify the failed phase and request cleanup exactly once.
 
+*Historical excerpt from the December 2026 baseline, before the readability refactor.*
+
 ```python
 @pytest.mark.parametrize('bad_result', [
     [(0, '> Task :compileJava UP-TO-DATE')],

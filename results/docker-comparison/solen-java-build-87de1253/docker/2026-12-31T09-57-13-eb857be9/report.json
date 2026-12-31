@@ -1,0 +1,143 @@
+{
+  "config": {
+    "image": "ampoule-solen:8.14.3-jdk17",
+    "runtime": "docker",
+    "iterations": 20,
+    "crash_iterations": 0,
+    "scenario": "build",
+    "workload": "solen-java",
+    "policy": null
+  },
+  "utc": "2026-12-31T09:57:13.345473+00:00",
+  "environment": {
+    "ServerVersion": "29.10.2",
+    "Architecture": "aarch64",
+    "NCPU": 14,
+    "MemTotal": 16745230336,
+    "OperatingSystem": "Docker Desktop",
+    "image_id": "sha256:42ce8568ccb6b882afc5d9807daf341cc03fe0c7f9aab9dff3d9c6078f117ae8",
+    "digests": [
+      "ampoule-solen@sha256:42ce8568ccb6b882afc5d9807daf341cc03fe0c7f9aab9dff3d9c6078f117ae8"
+    ],
+    "git": {
+      "commit": "ec40aef8600f0c97e58bd1f7fc96f0da6f2dfedb",
+      "dirty": true
+    },
+    "python": "3.12.12",
+    "docker_sdk": "7.2.0"
+  },
+  "schema_version": 2,
+  "run_id": "2026-12-31T09-57-13-eb857be9",
+  "summary": {
+    "recovery_trials": 0,
+    "automatically_recovered": 0,
+    "recovery_unknown": 0,
+    "fallback_cleanup": 0,
+    "active_controls_survived": 0,
+    "deadlines_exceeded": 0,
+    "metrics": {
+      "destroy_ms": {
+        "count": 20,
+        "min": 80.54,
+        "median": 89.715,
+        "mean": 90.25765,
+        "p95": 104.73705,
+        "max": 105.612
+      },
+      "first_gradle_ms": {
+        "count": 20,
+        "min": 2334.8,
+        "median": 2414.947,
+        "mean": 2472.42025,
+        "p95": 2597.9767999999995,
+        "max": 3567.524
+      },
+      "first_jar_ms": {
+        "count": 20,
+        "min": 47.556,
+        "median": 53.9055,
+        "mean": 55.58155,
+        "p95": 70.94904999999999,
+        "max": 72.945
+      },
+      "repeat_gradle_ms": {
+        "count": 20,
+        "min": 2072.969,
+        "median": 2206.2825,
+        "mean": 2275.85955,
+        "p95": 2602.8947,
+        "max": 3329.05
+      },
+      "repeat_jar_ms": {
+        "count": 20,
+        "min": 49.051,
+        "median": 54.2185,
+        "mean": 55.6849,
+        "p95": 65.36960000000002,
+        "max": 74.862
+      },
+      "start_ms": {
+        "count": 20,
+        "min": 92.913,
+        "median": 103.7685,
+        "mean": 105.2262,
+        "p95": 116.97145,
+        "max": 130.983
+      },
+      "cpu_ns": {
+        "count": 20,
+        "min": 14375394000,
+        "median": 14864187500.0,
+        "mean": 15155912800,
+        "p95": 17941557700.0,
+        "max": 17946587000
+      },
+      "idle_bytes": {
+        "count": 20,
+        "min": 1994752,
+        "median": 2254848.0,
+        "mean": 2385920,
+        "p95": 3063603.2,
+        "max": 3371008
+      },
+      "after_bytes": {
+        "count": 20,
+        "min": 5111808,
+        "median": 5791744.0,
+        "mean": 11382374.4,
+        "p95": 30766284.8,
+        "max": 30945280
+      },
+      "peak_bytes": {
+        "count": 20,
+        "min": 523845632,
+        "median": 535603200.0,
+        "mean": 536760524.8,
+        "p95": 549730918.4,
+        "max": 553439232
+      }
+    },
+    "settings": [
+      {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      }
+    ],
+    "isolation": [],
+    "successful": 20,
+    "failed": 0,
+    "verified_removed": 20,
+    "cleanup_unknown": 0,
+    "crash_trials": 0,
+    "orphans_at_2s": 0,
+    "unknown_at_2s": 0,
+    "orphan_rate": null
+  },
+  "samples": "samples.json"
+}

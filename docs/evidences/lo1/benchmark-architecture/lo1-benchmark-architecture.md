@@ -29,6 +29,8 @@ The existing SandboxManager already defined the operations Architect needed. The
 
 The workload choice is visible in this excerpt from `BenchmarkEngine.trial()`. The two build functions share the session lifecycle but can define different checks.
 
+*Historical excerpt from the December 2026 baseline, before the readability refactor.*
+
 ```python
 if scenario in ('all', 'build'):
     build = scenarios.solen_build if workload == 'solen-java' else scenarios.build

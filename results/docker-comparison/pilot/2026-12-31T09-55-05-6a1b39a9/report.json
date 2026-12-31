@@ -1,0 +1,65 @@
+{
+  "config": {
+    "image": "ampoule-solen:8.14.3-jdk17",
+    "runtime": "hardened",
+    "iterations": 3,
+    "crash_iterations": 0,
+    "scenario": "build",
+    "workload": "solen-java",
+    "policy": {
+      "memory_mib": 256,
+      "cpus": 1,
+      "pids": 64,
+      "deadline_seconds": 60
+    }
+  },
+  "utc": "2026-12-31T09:55:05.639899+00:00",
+  "environment": {
+    "ServerVersion": "29.10.2",
+    "Architecture": "aarch64",
+    "NCPU": 14,
+    "MemTotal": 16745230336,
+    "OperatingSystem": "Docker Desktop",
+    "image_id": "sha256:42ce8568ccb6b882afc5d9807daf341cc03fe0c7f9aab9dff3d9c6078f117ae8",
+    "digests": [
+      "ampoule-solen@sha256:42ce8568ccb6b882afc5d9807daf341cc03fe0c7f9aab9dff3d9c6078f117ae8"
+    ],
+    "git": {
+      "commit": "ec40aef8600f0c97e58bd1f7fc96f0da6f2dfedb",
+      "dirty": true
+    },
+    "python": "3.12.12",
+    "docker_sdk": "7.2.0"
+  },
+  "schema_version": 2,
+  "run_id": "2026-12-31T09-55-05-6a1b39a9",
+  "summary": {
+    "metrics": {},
+    "settings": [
+      {
+        "Memory": 268435456,
+        "NanoCpus": 1000000000,
+        "CpuQuota": 0,
+        "PidsLimit": 64,
+        "NetworkMode": "none",
+        "CapDrop": [
+          "ALL"
+        ],
+        "SecurityOpt": [
+          "no-new-privileges"
+        ],
+        "Privileged": false
+      }
+    ],
+    "isolation": [],
+    "successful": 0,
+    "failed": 3,
+    "verified_removed": 3,
+    "cleanup_unknown": 0,
+    "crash_trials": 0,
+    "orphans_at_2s": 0,
+    "unknown_at_2s": 0,
+    "orphan_rate": null
+  },
+  "samples": "samples.json"
+}

@@ -11,6 +11,7 @@ def _sanitize_slug(
     default: str,
     max_length: int,
 ) -> str:
+    """Restrict names to a single bounded component and fall back for empty results."""
     cleaned = re.sub(allowed_pattern, '-', value)
     cleaned = re.sub(r'\.{2,}', '-', cleaned)
     cleaned = re.sub(r'-{2,}', '-', cleaned).strip('.-_')

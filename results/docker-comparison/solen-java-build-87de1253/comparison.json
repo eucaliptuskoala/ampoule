@@ -1,0 +1,73 @@
+{
+  "order": [
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker"
+  ],
+  "failed": 0,
+  "docker": "docker/2026-12-31T09-57-13-eb857be9/report.json",
+  "hardened": "hardened/2026-12-31T09-57-13-9a428aaa/report.json",
+  "paired_deltas": {
+    "start_ms": {
+      "count": 20,
+      "median_ms": -3.5279999999999987
+    },
+    "first_gradle_ms": {
+      "count": 20,
+      "median_ms": 182.30849999999987
+    },
+    "first_jar_ms": {
+      "count": 20,
+      "median_ms": 2.276
+    },
+    "repeat_gradle_ms": {
+      "count": 20,
+      "median_ms": 94.95449999999983
+    },
+    "repeat_jar_ms": {
+      "count": 20,
+      "median_ms": 2.413499999999999
+    },
+    "destroy_ms": {
+      "count": 20,
+      "median_ms": -47.58
+    }
+  }
+}

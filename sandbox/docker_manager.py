@@ -13,6 +13,7 @@ class DockerManager(SandboxManager):
     """Isolated Docker container sandbox delegating tar serialization to utils.archive."""
 
     def __init__(self, image: str) -> None:
+        """Keep connection failures available for diagnostics through init_error."""
         if not image or not image.strip():
             raise ValueError('DockerManager requires an explicit container image.')
 
@@ -34,6 +35,7 @@ class DockerManager(SandboxManager):
         return self.client is not None
 
     def _ensure_client(self) -> None:
+        """Reject operations when Docker initialization failed."""
         if not self.is_available():
             raise RuntimeError(
                 f'Docker daemon is unavailable ({self.init_error}). '
@@ -41,6 +43,7 @@ class DockerManager(SandboxManager):
             )
 
     def _remove_container_with_retry(self, container, max_attempts: int = 2) -> None:
+        """Retry removal when workspace setup fails before the caller receives an ID."""
         for attempt in range(max_attempts):
             try:
                 container.remove(force=True)
@@ -65,7 +68,14 @@ class DockerManager(SandboxManager):
                         exc,
                     )
 
+    def _container_options(self) -> dict:
+        return {}
+
+    def _prepare_workspace(self, container):
+        return container.exec_run('mkdir -p /app')
+
     def create_session(self) -> str:
+        """Keep the main process alive across commands and return the container ID."""
         self._ensure_client()
         container = self.client.containers.run(
             image=self.image,
@@ -73,9 +83,10 @@ class DockerManager(SandboxManager):
             working_dir='/app',
             detach=True,
             tty=True,
+            **self._container_options(),
         )
         try:
-            exit_code, output = container.exec_run('mkdir -p /app')
+            exit_code, output = self._prepare_workspace(container)
             if exit_code != 0:
                 detail = output.decode('utf-8', errors='replace') if output else ''
                 raise RuntimeError(f'Failed to initialize /app in container (exit code {exit_code}): {detail}')
@@ -86,6 +97,7 @@ class DockerManager(SandboxManager):
         return container.id
 
     def execute(self, session_id: str, cmd: str) -> tuple[int, str]:
+        """Wait for Docker exec and collect output without enforcing a command deadline."""
         self._ensure_client()
         container = self.client.containers.get(session_id)
         exit_code, output = container.exec_run(cmd, workdir='/app')
@@ -93,6 +105,7 @@ class DockerManager(SandboxManager):
         return (exit_code, output_str)
 
     def write_file(self, session_id: str, path: str, content: str) -> None:
+        """Upload a UTF-8 file as an in-memory tar relative to /app."""
         self._ensure_client()
         container = self.client.containers.get(session_id)
 
@@ -101,6 +114,7 @@ class DockerManager(SandboxManager):
         container.put_archive('/app', tar_stream)
 
     def read_file(self, session_id: str, path: str) -> Optional[str]:
+        """Return decoded text or None when cat exits unsuccessfully."""
         self._ensure_client()
         container = self.client.containers.get(session_id)
         exit_code, output = container.exec_run(f'cat {path}', workdir='/app')
@@ -109,12 +123,14 @@ class DockerManager(SandboxManager):
         return output.decode('utf-8', errors='replace')
 
     def get_archive(self, session_id: str, path: str = '/tmp/project.tar.gz') -> bytes:
+        """Return Docker tar bytes or unwrap the requested .tar.gz artifact."""
         self._ensure_client()
         container = self.client.containers.get(session_id)
         bits, _ = container.get_archive(path)
         return extract_archive_member(bits, path)
 
     def destroy(self, session_id: str) -> None:
+        """Force removal and tolerate repeated requests for an absent container."""
         if not self.is_available():
             return
         try:
@@ -124,6 +140,7 @@ class DockerManager(SandboxManager):
             return
 
     def close(self) -> None:
+        """Release the SDK client. Call destroy separately for each sandbox."""
         if self.client is not None:
             try:
                 self.client.close()

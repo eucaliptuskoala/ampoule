@@ -1,108 +1,107 @@
 # Ampoule
 
-> **Ephemeral Sandbox Isolation & Orchestration Benchmark for Agentic Code Execution**  
-> Comparing naive Docker execution against hardened containers and Kubernetes Ephemeral Jobs under hostile workloads and process crashes.
+Ampoule measures the cost and behaviour of temporary workspaces for Architect's generated code.
+The current runtime is **baseline Docker**. Cycle 1 defined the experiments and Cycle 2 implemented
+the benchmark. Hardened Docker, automatic orphan recovery, Kubernetes and VM-backed runtimes are planned.
 
----
+## Follow one run
 
-## Overview
+A **run** is a series of **trials**. Each trial uses a fresh **session** (one container).
+The **runtime** manages sessions. The **image** supplies the tools. The **scenario** selects checks.
+The **workload** selects the default image and the program used by build checks.
 
-Autonomous AI coding agents rely on a tool-use loop (`generate -> execute -> observe -> fix`) to compile, test, and package generated projects. Executing LLM-generated code is inherently **untrusted code execution**: infinite loops, memory bombs, fork bombs, unrestricted network egress, and mid-run worker crashes can hang pipelines, exhaust host resources, or leave orphaned "zombie" containers running indefinitely.
+1. [CLI](benchmarks/cli.py) resolves [configuration](benchmarks/models.py), prints the plan,
+   looks up the cached image and pins its ID for the run.
+2. [BenchmarkEngine](benchmarks/engine.py) schedules regular sessions first, then crash sessions.
+   Each trial starts a container through [DockerManager](sandbox/docker_manager.py).
+   A persistent main process keeps the workspace available across commands.
+3. [DockerObserver](benchmarks/observer.py) reads configuration and counters from Docker.
+   [Scenarios](benchmarks/scenarios.py) upload fixed [workloads](workloads/) into `/app` through
+   [in-memory TAR files](utils/archive.py), time commands and validate their results.
+4. The engine requests removal in `finally`, then checks the session ID independently.
+   It records errors and continues only when Docker confirms absence.
+5. [Reporting](benchmarks/reports.py) saves individual measurements and a statistical summary.
 
-**Ampoule** (named after a single-use sealed glass capsule: fill, test, extract result, destroy) is an empirical infrastructure benchmark comparing three ephemeral sandbox runtimes behind a unified `SandboxManager` contract:
+The optional [LangGraph agent](agent/graph.py) uses the same [SandboxManager contract](sandbox/manager.py).
+Benchmark loops use deterministic inputs without model calls.
 
-1. **Docker Baseline (`DockerManager`):** Ported directly from the initial *Architect* AI service implementation—unbounded container execution without resource quotas, execution timeouts, or orphan cleanup.
-2. **Hardened Docker (`HardenedDockerManager`):** Isolated local containers enforcing `mem_limit`, `nano_cpus`, `pids_limit`, `network_mode='none'`, `cap_drop=['ALL']`, strict command timeouts, and an orphan container reaper.
-3. **Kubernetes Ephemeral Jobs (`K8sJobManager`):** Declarative pod-per-execution sandboxes managed by Kubernetes (`activeDeadlineSeconds`, `ttlSecondsAfterFinished`, `resources.limits`, and non-root `securityContext`).
+## Run from the repository root
 
-Full personal development plan, learning outcomes, and research cycle details can be found in [docs/pdp.md](docs/pdp.md).
+Install uv and start Docker. The CLI requires cached images. For the original pinned Python image
+and historical experiment parameters, see [Cycle 2](docs/cycles/02-docker-baseline.md).
 
----
-
-## Architecture
-
-The benchmark separates **orchestration** (deterministic workloads or an optional LangGraph agent) from **sandbox execution** via the `SandboxManager` abstract interface:
-
-```text
-           +---------------------------------------------------+
-           |   Benchmark Harness / Optional LangGraph Agent    |
-           |  - Deterministic Workloads (Normal & Hostile)     |
-           |  - Optional E2E Agent Loop (RunnableConfig)       |
-           +-------------------------+-------------------------+
-                                     |
-                           [ SandboxManager ABC ]
-                      (Unified Lifecycle Contract)
-                                     |
-          +--------------------------+--------------------------+
-          |                          |                          |
-          v                          v                          v
-+--------------------+    +--------------------+    +--------------------+
-|  Docker Baseline   |    |  Hardened Docker   |    |  Kubernetes Jobs   |
-|  (Architect v1)    |    |  (Cgroups/No-Net)  |    |  (K3s/Kind/Minikube)|
-|  - No limits       |    |  - mem/cpu/pids    |    |  - Pod isolation   |
-|  - No timeout      |    |  - cap_drop=['ALL']|    |  - TTL auto-clean  |
-|  - Zombie leaks    |    |  - Timeout/Reaper  |    |  - ResourceQuota   |
-+--------------------+    +--------------------+    +--------------------+
-```
-
-### `SandboxManager` Contract
-
-Every runtime implements the exact same lifecycle interface (ported from `Architect/ai/sandbox/manager.py`):
-
-| Method | Role |
-| :--- | :--- |
-| `create_session()` | Provision an isolated sandbox environment and return `session_id`. |
-| `write_file(session_id, path, content)` | Inject generated source files into the sandbox workspace (`/app`). |
-| `execute(session_id, cmd)` | Run build/test commands inside the sandbox and return `(exit_code, output)`. |
-| `read_file(session_id, path)` | Inspect generated artifacts or logs inside the sandbox. |
-| `get_archive(session_id, path)` | Extract the verified build output as `.tar.gz` bytes. |
-| `destroy(session_id)` | Tear down the sandbox and guarantee zero leftover resources. |
-
----
-
-## Chaos & Benchmark Scenarios
-
-| Scenario | Payload Type | What It Measures |
-| :--- | :--- | :--- |
-| **`normal_build`** | Minimal Java/Gradle or Python project | Cold-start latency (ms), execution overhead, and teardown speed. |
-| **`infinite_loop_hang`** | `while True: pass` | Whether `execute()` enforces a deterministic timeout instead of blocking the worker forever. |
-| **`memory_bomb_oom`** | Unbounded RAM allocation | Whether `OOMKilled` is contained inside the sandbox without crashing the host/worker. |
-| **`fork_bomb`** | Recursive process spawning | Whether `pids_limit` prevents host PID table exhaustion. |
-| **`network_egress`** | Outbound HTTP/DNS probe | Whether `network_mode='none'` / Kubernetes `NetworkPolicy` blocks unauthorized exfiltration. |
-| **`coordinator_sigkill`** | Kill Python runner mid-session | Orphaned/zombie container count left behind and automatic TTL/reaper cleanup. |
-
----
-
-## Prerequisites
-
-- **Python:** 3.12+ (managed via `uv`)
-- **Package Manager:** [`uv`](https://docs.astral.sh/uv/)
-- **Docker:** Local Docker daemon for `DockerManager` and `HardenedDockerManager`
-- **Local Kubernetes (Cycle 4+):** `kind`, `k3s`, or `minikube` + `kubectl` for `K8sJobManager`
-
----
-
-## Getting Started
-
-```bash
-# Clone the repository
-git clone https://github.com/eucaliptuskoala/ampoule.git
-cd ampoule
-
-# Sync Python dependencies
+```sh
 uv sync
-
-# Run unit & contract tests
-uv run pytest -v
-
-# Run static analysis
-uv run ruff check .
+docker pull python:3.12-slim
+uv run python -m benchmarks.cli run --help
+uv run python -m benchmarks.cli run --scenario lifecycle --iterations 1
+uv run python -m benchmarks.cli run --scenario all --iterations 2 --crash-iterations 1
 ```
 
----
+For the [offline Java fixture](workloads/java/solen-timeline/README.md), prepare JDK 17 and Gradle first.
 
-## Key Documentation
+```sh
+docker build --network=none -t ampoule-solen:8.14.3-jdk17 - < images/solen.Dockerfile
+uv run python -m benchmarks.cli run --scenario build --workload solen-java --iterations 2
+```
 
-- [Personal Development Plan (PDP)](docs/pdp.md) — Research goals, HBO-i Learning Outcomes alignment, and 5-cycle roadmap.
-- [Agent Guidelines](AGENTS.md) — Coding standards, `uv` usage, and architectural rules.
-- [Porting Guide from Architect](docs/porting-from-architect.md) — Exact modules ported from `Architect/ai/` and the baseline vulnerabilities under study.
+## Choose a scenario
+
+Every session includes startup, configuration inspection, removal and verification.
+
+| Scenario | Additional work per session |
+| --- | --- |
+| `lifecycle` | None. Only startup and removal are timed. |
+| `build` | Run Python twice or build and execute the Solen JAR twice. |
+| `isolation` | Read capabilities, NoNewPrivs and Seccomp from the Linux process. |
+| `delay` | Compare a 300 ms sleep with the same command under a 100 ms GNU timeout. |
+| `crash` | Kill a disposable [child coordinator](benchmarks/baseline.py) after readiness. Check container presence after two seconds, before parent cleanup. |
+| `all` | Run build, isolation and delay in each regular session. Schedule crash sessions separately. |
+
+Outside `build` and `all`, the workload only selects the default image. Use `--image` to override it.
+
+- Regular scenarios default to 20 trials. Set `--iterations` to change the count.
+- `--crash-iterations` appends crash sessions to any regular scenario. It defaults to 3 for
+  `all` and 0 otherwise. An explicit 0 disables additional crashes.
+- For `crash` alone, specify either count flag or neither (default 3). Passing both is an error.
+
+For example, `--scenario build --iterations 3 --crash-iterations 2` now creates five sessions.
+Earlier versions silently ignored the two additional crashes. The three build sessions execute
+the selected program six times. Crash sessions do no builds.
+
+## Read the results
+
+Each completed run writes a unique directory under `--output` (default `results/`).
+[Python results](results/docker-baseline/) and [Java results](results/solen-java/) also include
+separately prepared validation scripts, manifests and charts.
+
+- `samples.json` retains every attempted trial, including failed trials. Python keys
+  `first_ms` and `warm_ms` denote first and repeat invocations. Java times Gradle and JAR separately.
+- `report.json` records the environment, image, resolved counts, Git revision and summary.
+  Median and inclusive p95 use successful regular trials. CPU is the difference in cumulative
+  nanoseconds across a pair. Memory snapshots in bytes can miss the peak.
+- `orphan_at_2s` describes presence before intervention. `removed` records final absence
+  (true), continued presence (false) or uncertainty (null). A stopped container still counts as present.
+  Unknown crash observations are excluded from the orphan rate and counted separately.
+
+A workload failure with verified cleanup allows the next trial. Unconfirmed cleanup stops the series.
+The CLI returns 1 for a report with failed trials and 2 for invalid arguments.
+Results accumulate in memory until the run ends. Losing the parent can lose all pending measurements
+and leave a container behind. Baseline Docker has no independent reaper, explicit resource ceilings
+or manager-enforced command deadline. Use the provided bounded workloads.
+
+## Verify
+
+```sh
+uv run ruff check .
+uv run pytest -W error::ResourceWarning -v
+AMPOULE_DOCKER=1 AMPOULE_SOLEN=1 uv run pytest -W error::ResourceWarning -v
+```
+
+The last command requires both cached images. The default CI runs lint and non-integration tests.
+
+## Research
+
+[Development plan](docs/pdp.md) · [Cycle 1 design](docs/cycles/01-research-and-design.md) ·
+[Cycle 2 measurements](docs/cycles/02-docker-baseline.md) · [Evidence](docs/evidences/) ·
+[Architect porting guide](docs/porting-from-architect.md) · [Conventions](AGENTS.md)

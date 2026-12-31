@@ -1,0 +1,71 @@
+{
+  "config": {
+    "image": "python:3.12-slim",
+    "runtime": "hardened",
+    "iterations": 3,
+    "crash_iterations": 0,
+    "scenario": "recovery",
+    "workload": "python",
+    "policy": {
+      "memory_mib": 1024,
+      "cpus": 2,
+      "pids": 64,
+      "deadline_seconds": 60
+    }
+  },
+  "utc": "2026-12-31T09:56:06.018996+00:00",
+  "environment": {
+    "ServerVersion": "29.10.2",
+    "Architecture": "aarch64",
+    "NCPU": 14,
+    "MemTotal": 16745230336,
+    "OperatingSystem": "Docker Desktop",
+    "image_id": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "digests": [
+      "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+    ],
+    "git": {
+      "commit": "ec40aef8600f0c97e58bd1f7fc96f0da6f2dfedb",
+      "dirty": true
+    },
+    "python": "3.12.12",
+    "docker_sdk": "7.2.0"
+  },
+  "schema_version": 2,
+  "run_id": "2026-12-31T09-56-06-09ac91d4",
+  "summary": {
+    "recovery_trials": 3,
+    "automatically_recovered": 3,
+    "recovery_unknown": 0,
+    "fallback_cleanup": 0,
+    "active_controls_survived": 3,
+    "deadlines_exceeded": 0,
+    "metrics": {},
+    "settings": [
+      {
+        "Memory": 1073741824,
+        "NanoCpus": 2000000000,
+        "CpuQuota": 0,
+        "PidsLimit": 64,
+        "NetworkMode": "none",
+        "CapDrop": [
+          "ALL"
+        ],
+        "SecurityOpt": [
+          "no-new-privileges"
+        ],
+        "Privileged": false
+      }
+    ],
+    "isolation": [],
+    "successful": 3,
+    "failed": 0,
+    "verified_removed": 3,
+    "cleanup_unknown": 0,
+    "crash_trials": 3,
+    "orphans_at_2s": 3,
+    "unknown_at_2s": 0,
+    "orphan_rate": 1.0
+  },
+  "samples": "samples.json"
+}

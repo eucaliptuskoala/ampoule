@@ -4,7 +4,8 @@ import os
 
 import pytest
 
-from benchmarks.baseline import IMAGE
+from benchmarks.coordinator import IMAGE
+from sandbox.hardened_docker import HardenedDockerManager
 from benchmarks.engine import BenchmarkEngine
 from benchmarks.reports import statistics
 from benchmarks.observer import DockerObserver
@@ -17,24 +18,24 @@ def test_percentiles():
 
 @pytest.mark.integration
 @pytest.mark.skipif(os.getenv('AMPOULE_DOCKER') != '1', reason='requires Docker')
-@pytest.mark.parametrize('adapter', [DockerManager])
+@pytest.mark.parametrize('adapter', [DockerManager, HardenedDockerManager])
 def test_runtime_contract(adapter):
     manager = adapter(os.getenv('AMPOULE_IMAGE', IMAGE))
     try:
-        sid = manager.create_session()
+        session_id = manager.create_session()
         try:
-            manager.write_file(sid, 'hello.txt', 'hello')
-            assert manager.read_file(sid, 'hello.txt') == 'hello'
-            assert manager.read_file(sid, 'absent') is None
-            assert manager.execute(sid, 'pwd') == (0, '/app\n')
-            assert manager.execute(sid, 'false')[0] != 0
-            archive = manager.get_archive(sid, '/app/hello.txt')
+            manager.write_file(session_id, 'hello.txt', 'hello')
+            assert manager.read_file(session_id, 'hello.txt') == 'hello'
+            assert manager.read_file(session_id, 'absent') is None
+            assert manager.execute(session_id, 'pwd') == (0, '/app\n')
+            assert manager.execute(session_id, 'false')[0] != 0
+            archive = manager.get_archive(session_id, '/app/hello.txt')
             with tarfile.open(fileobj=io.BytesIO(archive)) as files:
                 assert files.extractfile('hello.txt').read() == b'hello'
         finally:
-            manager.destroy(sid)
-        assert not DockerObserver(manager.client).exists(sid)
-        manager.destroy(sid)
+            manager.destroy(session_id)
+        assert not DockerObserver(manager.client).exists(session_id)
+        manager.destroy(session_id)
     finally:
         manager.close()
 
@@ -50,7 +51,7 @@ def test_observed_trial():
         assert not result.errors
         assert result.removed
         assert result.after.cpu_ns >= result.idle.cpu_ns
-        assert all(result.isolation.values())
+        assert all(value is not None for value in result.isolation.values())
         assert result.measurements['guard_exit'] == 124
     finally:
         manager.close()

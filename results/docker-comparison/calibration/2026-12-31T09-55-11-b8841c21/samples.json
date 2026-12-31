@@ -1,0 +1,221 @@
+[
+  {
+    "scenario": "build",
+    "pair": null,
+    "resources": {
+      "memory.peak": 483852288,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "400000 100000",
+      "cpu.stat": {
+        "usage_usec": 12369163,
+        "user_usec": 11852195,
+        "system_usec": 516968,
+        "nice_usec": 0,
+        "nr_periods": 48,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 64,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "a0b037e1135eb2550d1fc4151b03222ad214802e627f0ae01877e16c55fc4b25",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 4000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2256896,
+      "cpu_ns": 20207000
+    },
+    "after": {
+      "memory_bytes": 82767872,
+      "cpu_ns": 12358371000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 87.226,
+      "first_gradle_ms": 2508.607,
+      "first_jar_ms": 54.353,
+      "repeat_gradle_ms": 2071.447,
+      "repeat_jar_ms": 55.703,
+      "destroy_ms": 41.523
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": null,
+    "resources": {
+      "memory.peak": 399429632,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "400000 100000",
+      "cpu.stat": {
+        "usage_usec": 12249623,
+        "user_usec": 11723362,
+        "system_usec": 526260,
+        "nice_usec": 0,
+        "nr_periods": 47,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 64,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "a05f0e562085e55aff8c916b503ef8009fdfe85464ed4e932f206fcbd867f6a2",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 4000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2441216,
+      "cpu_ns": 20226000
+    },
+    "after": {
+      "memory_bytes": 5492736,
+      "cpu_ns": 12239187000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 91.129,
+      "first_gradle_ms": 2350.76,
+      "first_jar_ms": 55.769,
+      "repeat_gradle_ms": 2125.152,
+      "repeat_jar_ms": 54.911,
+      "destroy_ms": 39.174
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": null,
+    "resources": {
+      "memory.peak": 402219008,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "400000 100000",
+      "cpu.stat": {
+        "usage_usec": 12647555,
+        "user_usec": 12105575,
+        "system_usec": 541980,
+        "nice_usec": 0,
+        "nr_periods": 49,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 64,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "9eed9da55f9c7e2f38743fc910d19b8f59c13dc3963daa21b1570a1d07c1f3bd",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 4000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2400256,
+      "cpu_ns": 20314000
+    },
+    "after": {
+      "memory_bytes": 6012928,
+      "cpu_ns": 12636752000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 94.756,
+      "first_gradle_ms": 2378.593,
+      "first_jar_ms": 60.179,
+      "repeat_gradle_ms": 2315.856,
+      "repeat_jar_ms": 60.203,
+      "destroy_ms": 46.22
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  }
+]

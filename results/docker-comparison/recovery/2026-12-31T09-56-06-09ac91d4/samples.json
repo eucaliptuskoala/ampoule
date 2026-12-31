@@ -1,0 +1,125 @@
+[
+  {
+    "scenario": "recovery",
+    "pair": null,
+    "resources": null,
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": {
+      "control_id": "407825049ac5a08ff490fafd2da370a8408786662e02b10b41fca9bad62da000",
+      "recovery_time_ms": 35200.181,
+      "orphan_at_60s": false,
+      "automatic_recovery": true,
+      "fallback_cleanup": false,
+      "active_session_survived": true,
+      "control_removed": true
+    },
+    "session_id": "fdca8cb2ffd56be2453212747ab4c9c98a43958e8ab384e5df6d2cd180184352",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": null,
+    "after": null,
+    "isolation": null,
+    "measurements": {
+      "start_ms": 106.03,
+      "destroy_ms": 1.761
+    },
+    "orphan_at_2s": true,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "recovery",
+    "pair": null,
+    "resources": null,
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": {
+      "control_id": "9e779f57f2c32804d3262e5a7abef3dda74d68ea63f2addbe4c4d574f07c44db",
+      "recovery_time_ms": 34615.767,
+      "orphan_at_60s": false,
+      "automatic_recovery": true,
+      "fallback_cleanup": false,
+      "active_session_survived": true,
+      "control_removed": true
+    },
+    "session_id": "c6c64e74882d9a2395ad787fb2260718239f27d92d26e373f20372cc8f6e1071",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": null,
+    "after": null,
+    "isolation": null,
+    "measurements": {
+      "start_ms": 99.904,
+      "destroy_ms": 2.042
+    },
+    "orphan_at_2s": true,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "recovery",
+    "pair": null,
+    "resources": null,
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": {
+      "control_id": "b9e57831e03806c6ef15441362a37f45ed220dfc562e0d17527687a3ba1e2439",
+      "recovery_time_ms": 34197.042,
+      "orphan_at_60s": false,
+      "automatic_recovery": true,
+      "fallback_cleanup": false,
+      "active_session_survived": true,
+      "control_removed": true
+    },
+    "session_id": "e9265d5259f4e3a6bad5b681dab110c0a110d5ce10d5f0ba68988c78d8cc9487",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": null,
+    "after": null,
+    "isolation": null,
+    "measurements": {
+      "start_ms": 114.335,
+      "destroy_ms": 1.738
+    },
+    "orphan_at_2s": true,
+    "removed": true,
+    "errors": []
+  }
+]

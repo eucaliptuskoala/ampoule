@@ -1,0 +1,65 @@
+{
+  "order": [
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker",
+    "docker",
+    "hardened",
+    "hardened",
+    "docker"
+  ],
+  "failed": 0,
+  "docker": "docker/2026-12-31T10-00-41-181abc3c/report.json",
+  "hardened": "hardened/2026-12-31T10-00-41-45fe27c5/report.json",
+  "paired_deltas": {
+    "start_ms": {
+      "count": 20,
+      "median_ms": -4.881000000000007
+    },
+    "first_ms": {
+      "count": 20,
+      "median_ms": -3.2419999999999973
+    },
+    "warm_ms": {
+      "count": 20,
+      "median_ms": 42.731
+    },
+    "destroy_ms": {
+      "count": 20,
+      "median_ms": -34.344
+    }
+  }
+}

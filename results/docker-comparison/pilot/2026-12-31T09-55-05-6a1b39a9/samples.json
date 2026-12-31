@@ -1,0 +1,209 @@
+[
+  {
+    "scenario": "build",
+    "pair": null,
+    "resources": {
+      "memory.peak": 251625472,
+      "memory.max": 268435456,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "100000 100000",
+      "cpu.stat": {
+        "usage_usec": 1936482,
+        "user_usec": 1791670,
+        "system_usec": 144811,
+        "nice_usec": 0,
+        "nr_periods": 21,
+        "nr_throttled": 18,
+        "throttled_usec": 2394066,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 44,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "c50706bc2444f1f793da365fd6166dca7164c5af73ca86501a26e9c5c315518c",
+    "settings": {
+      "Memory": 268435456,
+      "NanoCpus": 1000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2453504,
+      "cpu_ns": 21299000
+    },
+    "after": null,
+    "isolation": null,
+    "measurements": {
+      "start_ms": 80.958,
+      "first_gradle_ms": 1920.082,
+      "destroy_ms": 38.589
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": [
+      "RuntimeError: first compilation failed or skipped:  the build \n\nFAILURE: Build failed with an exception.\n\n* What went wrong:\nDirectory '/app' does not contain a Gradle build.\n\nA Gradle build's root directory should contain one of the possible settings files: settings.gradle, settings.gradle.kts, settings.gradle.dcl.It may also contain one of the possible build files: build.gradle, build.gradle.kts, build.gradle.dcl.\n\nTo create a new Gradle build in this directory run 'gradle init'\n\nFor more information about the 'init' task, please refer to https://docs.gradle.org/8.14.3/userguide/build_init_plugin.html in the Gradle documentation.\n\nFor more details on creating a Gradle build, please refer to https://docs.gradle.org/8.14.3/userguide/tutorial_using_tasks.html in the Gradle documentation.\n\n* Try:\n> Run gradle init to create a new Gradle build in this directory.\n> Run with --stacktrace option to get the stack trace.\n> Run with --info or --debug option to get more log output.\n> Get more help at https://help.gradle.org.\n\nBUILD FAILED in 1s\n"
+    ]
+  },
+  {
+    "scenario": "build",
+    "pair": null,
+    "resources": {
+      "memory.peak": 248721408,
+      "memory.max": 268435456,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "100000 100000",
+      "cpu.stat": {
+        "usage_usec": 1927988,
+        "user_usec": 1767489,
+        "system_usec": 160498,
+        "nice_usec": 0,
+        "nr_periods": 20,
+        "nr_throttled": 18,
+        "throttled_usec": 2098391,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 44,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "880b0faf3bf39470647e7579347d273389234515c520abe0dc53883d061102dd",
+    "settings": {
+      "Memory": 268435456,
+      "NanoCpus": 1000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2658304,
+      "cpu_ns": 22007000
+    },
+    "after": null,
+    "isolation": null,
+    "measurements": {
+      "start_ms": 104.426,
+      "first_gradle_ms": 1892.472,
+      "destroy_ms": 41.738
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": [
+      "RuntimeError: first compilation failed or skipped:  the build \n\nFAILURE: Build failed with an exception.\n\n* What went wrong:\nDirectory '/app' does not contain a Gradle build.\n\nA Gradle build's root directory should contain one of the possible settings files: settings.gradle, settings.gradle.kts, settings.gradle.dcl.It may also contain one of the possible build files: build.gradle, build.gradle.kts, build.gradle.dcl.\n\nTo create a new Gradle build in this directory run 'gradle init'\n\nFor more information about the 'init' task, please refer to https://docs.gradle.org/8.14.3/userguide/build_init_plugin.html in the Gradle documentation.\n\nFor more details on creating a Gradle build, please refer to https://docs.gradle.org/8.14.3/userguide/tutorial_using_tasks.html in the Gradle documentation.\n\n* Try:\n> Run gradle init to create a new Gradle build in this directory.\n> Run with --stacktrace option to get the stack trace.\n> Run with --info or --debug option to get more log output.\n> Get more help at https://help.gradle.org.\n\nBUILD FAILED in 1s\n"
+    ]
+  },
+  {
+    "scenario": "build",
+    "pair": null,
+    "resources": {
+      "memory.peak": 247160832,
+      "memory.max": 268435456,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "100000 100000",
+      "cpu.stat": {
+        "usage_usec": 1856564,
+        "user_usec": 1718298,
+        "system_usec": 138265,
+        "nice_usec": 0,
+        "nr_periods": 19,
+        "nr_throttled": 18,
+        "throttled_usec": 2364863,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 44,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "d8938f4ac0c8698cc36c26c2f650414e071a10d164e0ee82bd8ed16f96dd49c2",
+    "settings": {
+      "Memory": 268435456,
+      "NanoCpus": 1000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2347008,
+      "cpu_ns": 21129000
+    },
+    "after": null,
+    "isolation": null,
+    "measurements": {
+      "start_ms": 97.27,
+      "first_gradle_ms": 1806.629,
+      "destroy_ms": 43.873
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": [
+      "RuntimeError: first compilation failed or skipped:  the build \n\nFAILURE: Build failed with an exception.\n\n* What went wrong:\nDirectory '/app' does not contain a Gradle build.\n\nA Gradle build's root directory should contain one of the possible settings files: settings.gradle, settings.gradle.kts, settings.gradle.dcl.It may also contain one of the possible build files: build.gradle, build.gradle.kts, build.gradle.dcl.\n\nTo create a new Gradle build in this directory run 'gradle init'\n\nFor more information about the 'init' task, please refer to https://docs.gradle.org/8.14.3/userguide/build_init_plugin.html in the Gradle documentation.\n\nFor more details on creating a Gradle build, please refer to https://docs.gradle.org/8.14.3/userguide/tutorial_using_tasks.html in the Gradle documentation.\n\n* Try:\n> Run gradle init to create a new Gradle build in this directory.\n> Run with --stacktrace option to get the stack trace.\n> Run with --info or --debug option to get more log output.\n> Get more help at https://help.gradle.org.\n\nBUILD FAILED in 1s\n"
+    ]
+  }
+]

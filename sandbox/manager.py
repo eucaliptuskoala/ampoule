@@ -3,6 +3,7 @@ from typing import Optional
 
 
 class SandboxManager(ABC):
+    """Runtime contract shared by benchmark scenarios and the optional code generation agent."""
 
     @abstractmethod
     def create_session(self) -> str:
@@ -11,7 +12,7 @@ class SandboxManager(ABC):
 
     @abstractmethod
     def execute(self, session_id: str, cmd: str) -> tuple[int, str]:
-        """Execute a shell command in the sandbox session, returning (exit_code, output)."""
+        """Execute a command in the sandbox session, returning (exit_code, output)."""
         ...
 
     @abstractmethod

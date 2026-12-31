@@ -1,0 +1,209 @@
+[
+  {
+    "scenario": "build",
+    "pair": null,
+    "resources": {
+      "memory.peak": 268435456,
+      "memory.max": 268435456,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 44,
+        "oom": 1,
+        "oom_kill": 1,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "100000 100000",
+      "cpu.stat": {
+        "usage_usec": 2227640,
+        "user_usec": 2077150,
+        "system_usec": 150489,
+        "nice_usec": 0,
+        "nr_periods": 23,
+        "nr_throttled": 22,
+        "throttled_usec": 2735323,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 46,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "ec0466e9d005388e845e9ca7f143eb030afc254f9ee0d9d1dcdea498a0241400",
+    "settings": {
+      "Memory": 268435456,
+      "NanoCpus": 1000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2363392,
+      "cpu_ns": 21094000
+    },
+    "after": null,
+    "isolation": null,
+    "measurements": {
+      "start_ms": 83.572,
+      "first_gradle_ms": 2148.356,
+      "destroy_ms": 43.718
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": [
+      "RuntimeError: first compilation failed or skipped: The daemon has started executing the build.\n2026-12-31T09:56:48.531+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=66b87a30-1b5b-4bd0-91a8-5625f2df79c1,javaHome=/opt/java/openjdk,javaVersion=17,javaVendor=Eclipse Adoptium,daemonRegistryDir=/app/.gradle-home/daemon,pid=45,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country,-Duser.language=en,-Duser.variant]----- End of the daemon log -----\n\n\nFAILURE: Build failed with an exception.\n\n* What went wrong:\nGradle build daemon disappeared unexpectedly (it may have been killed or may have crashed)\n\n* Try:\n> Run with --stacktrace option to get the stack trace.\n> Run with --info or --debug option to get more log output.\n> Run with --scan to get full insights.\n> Get more help at https://help.gradle.org.\n"
+    ]
+  },
+  {
+    "scenario": "build",
+    "pair": null,
+    "resources": {
+      "memory.peak": 268435456,
+      "memory.max": 268435456,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 49,
+        "oom": 1,
+        "oom_kill": 1,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "100000 100000",
+      "cpu.stat": {
+        "usage_usec": 2126665,
+        "user_usec": 1981328,
+        "system_usec": 145337,
+        "nice_usec": 0,
+        "nr_periods": 22,
+        "nr_throttled": 20,
+        "throttled_usec": 2603522,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 46,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "2528611467c86e506ebd8fc39e0781555ce88771da31ef7a4c7ceec24abda83a",
+    "settings": {
+      "Memory": 268435456,
+      "NanoCpus": 1000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 3178496,
+      "cpu_ns": 19707000
+    },
+    "after": null,
+    "isolation": null,
+    "measurements": {
+      "start_ms": 95.135,
+      "first_gradle_ms": 2071.171,
+      "destroy_ms": 32.922
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": [
+      "RuntimeError: first compilation failed or skipped: The daemon has started executing the build.\n2026-12-31T09:56:50.863+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=5234b407-faab-4c81-bba6-19c3e6c0916c,javaHome=/opt/java/openjdk,javaVersion=17,javaVendor=Eclipse Adoptium,daemonRegistryDir=/app/.gradle-home/daemon,pid=45,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country,-Duser.language=en,-Duser.variant]----- End of the daemon log -----\n\n\nFAILURE: Build failed with an exception.\n\n* What went wrong:\nGradle build daemon disappeared unexpectedly (it may have been killed or may have crashed)\n\n* Try:\n> Run with --stacktrace option to get the stack trace.\n> Run with --info or --debug option to get more log output.\n> Run with --scan to get full insights.\n> Get more help at https://help.gradle.org.\n"
+    ]
+  },
+  {
+    "scenario": "build",
+    "pair": null,
+    "resources": {
+      "memory.peak": 268435456,
+      "memory.max": 268435456,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 29,
+        "oom": 1,
+        "oom_kill": 1,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "100000 100000",
+      "cpu.stat": {
+        "usage_usec": 2125693,
+        "user_usec": 1960015,
+        "system_usec": 165677,
+        "nice_usec": 0,
+        "nr_periods": 22,
+        "nr_throttled": 21,
+        "throttled_usec": 2460040,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 46,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "62d750efa5e1d0291af6ec1ccd2794283b425eef20165672a7c49d253473e97c",
+    "settings": {
+      "Memory": 268435456,
+      "NanoCpus": 1000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2650112,
+      "cpu_ns": 22268000
+    },
+    "after": null,
+    "isolation": null,
+    "measurements": {
+      "start_ms": 94.423,
+      "first_gradle_ms": 2053.34,
+      "destroy_ms": 33.595
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": [
+      "RuntimeError: first compilation failed or skipped: The daemon has started executing the build.\n2026-12-31T09:56:53.115+0000 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=ef6ed2c2-2c98-4340-817f-b0758b6ef8a0,javaHome=/opt/java/openjdk,javaVersion=17,javaVendor=Eclipse Adoptium,daemonRegistryDir=/app/.gradle-home/daemon,pid=45,idleTimeout=120000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country,-Duser.language=en,-Duser.variant]----- End of the daemon log -----\n\n\nFAILURE: Build failed with an exception.\n\n* What went wrong:\nGradle build daemon disappeared unexpectedly (it may have been killed or may have crashed)\n\n* Try:\n> Run with --stacktrace option to get the stack trace.\n> Run with --info or --debug option to get more log output.\n> Run with --scan to get full insights.\n> Get more help at https://help.gradle.org.\n"
+    ]
+  }
+]

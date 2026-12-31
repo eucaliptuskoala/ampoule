@@ -1,0 +1,127 @@
+{
+  "config": {
+    "image": "python:3.12-slim",
+    "runtime": "docker",
+    "iterations": 20,
+    "crash_iterations": 0,
+    "scenario": "build",
+    "workload": "python",
+    "policy": null
+  },
+  "utc": "2026-12-31T10:00:41.108217+00:00",
+  "environment": {
+    "ServerVersion": "29.10.2",
+    "Architecture": "aarch64",
+    "NCPU": 14,
+    "MemTotal": 16745230336,
+    "OperatingSystem": "Docker Desktop",
+    "image_id": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "digests": [
+      "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+    ],
+    "git": {
+      "commit": "ec40aef8600f0c97e58bd1f7fc96f0da6f2dfedb",
+      "dirty": true
+    },
+    "python": "3.12.12",
+    "docker_sdk": "7.2.0"
+  },
+  "schema_version": 2,
+  "run_id": "2026-12-31T10-00-41-181abc3c",
+  "summary": {
+    "recovery_trials": 0,
+    "automatically_recovered": 0,
+    "recovery_unknown": 0,
+    "fallback_cleanup": 0,
+    "active_controls_survived": 0,
+    "deadlines_exceeded": 0,
+    "metrics": {
+      "destroy_ms": {
+        "count": 20,
+        "min": 56.685,
+        "median": 72.03800000000001,
+        "mean": 71.93445,
+        "p95": 81.61269999999999,
+        "max": 81.721
+      },
+      "first_ms": {
+        "count": 20,
+        "min": 78.13,
+        "median": 86.24000000000001,
+        "mean": 87.77955,
+        "p95": 108.84585,
+        "max": 112.149
+      },
+      "start_ms": {
+        "count": 20,
+        "min": 98.548,
+        "median": 106.965,
+        "mean": 108.1244,
+        "p95": 119.3946,
+        "max": 121.401
+      },
+      "warm_ms": {
+        "count": 20,
+        "min": 37.036,
+        "median": 41.288,
+        "mean": 41.28595,
+        "p95": 45.7045,
+        "max": 48.963
+      },
+      "cpu_ns": {
+        "count": 20,
+        "min": 94062000,
+        "median": 100059000.0,
+        "mean": 100935200,
+        "p95": 108083000.0,
+        "max": 111598000
+      },
+      "idle_bytes": {
+        "count": 20,
+        "min": 2224128,
+        "median": 2813952.0,
+        "mean": 4105830.4,
+        "p95": 9191833.6,
+        "max": 9199616
+      },
+      "after_bytes": {
+        "count": 20,
+        "min": 3358720,
+        "median": 3809280.0,
+        "mean": 5408153.6,
+        "p95": 12854067.2,
+        "max": 19173376
+      },
+      "peak_bytes": {
+        "count": 20,
+        "min": 22245376,
+        "median": 24705024.0,
+        "mean": 25200435.2,
+        "p95": 27493990.4,
+        "max": 40054784
+      }
+    },
+    "settings": [
+      {
+        "Memory": 0,
+        "NanoCpus": 0,
+        "CpuQuota": 0,
+        "PidsLimit": null,
+        "NetworkMode": "bridge",
+        "CapDrop": null,
+        "SecurityOpt": null,
+        "Privileged": false
+      }
+    ],
+    "isolation": [],
+    "successful": 20,
+    "failed": 0,
+    "verified_removed": 20,
+    "cleanup_unknown": 0,
+    "crash_trials": 0,
+    "orphans_at_2s": 0,
+    "unknown_at_2s": 0,
+    "orphan_rate": null
+  },
+  "samples": "samples.json"
+}

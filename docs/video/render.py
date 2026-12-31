@@ -1,6 +1,9 @@
 from pathlib import Path
 import subprocess as sp
-import json, math, os, sys
+import json
+import math
+import os
+import sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 os.chdir(Path(__file__).parent)
@@ -114,7 +117,8 @@ def scene(i,title):
                 y=390+j//5*113 if n==20 else 447
                 box(x,y,150 if n==20 else 275,93 if n==20 else 257,accent)
                 label(x+46,y+(26 if n==20 else 64),f'{j+1:02}',46 if n==20 else 93,mono,bg)
-                if n==3: label(x+46,y+175,'PRESENT',34,mono,ink)
+                if n==3:
+                    label(x+46,y+175,'PRESENT',34,mono,ink)
                 stage(1+j*(.27 if n==20 else 1.1))
         else:
             java=i==8
@@ -133,7 +137,8 @@ def scene(i,title):
             stage(.65)
             for j,(x,y) in enumerate(pairs):
                 line(1070,ypos(x),1620,ypos(y),accent,3)
-                for xx,v in [(1070,x),(1620,y)]: d.ellipse((xx-7,ypos(v)-7,xx+7,ypos(v)+7),fg)
+                for xx,v in [(1070,x),(1620,y)]:
+                    d.ellipse((xx-7,ypos(v)-7,xx+7,ypos(v)+7),fg)
                 stage(1+j*.21)
     line(104,896,1816,896,fg,2)
     label(105,946,notes[i-1],43,serif,accent)
@@ -147,7 +152,8 @@ sheet=Image.new('RGB',(1440,1350))
 for i,(title,_) in enumerate(scenes,1):
     layers=scene(i,title)
     sheet.paste(Image.open(w/f'{i}.png'),((i-1)%3*480,(i-1)//3*270))
-    if preview: continue
+    if preview:
+        continue
     print(i,flush=True)
     prev=layers[0][1]
     for j,(time,frame) in enumerate(layers):
@@ -157,7 +163,8 @@ for i,(title,_) in enumerate(scenes,1):
             if j and k<min(count,10):
                 p=1-(1-(k+1)/min(count,10))**3
                 proc.stdin.write(Image.blend(prev,frame,p).tobytes())
-            else: proc.stdin.write(data)
+            else:
+                proc.stdin.write(data)
         prev=frame
 sheet.save('Storyboard.jpg',quality=93)
 if not preview:

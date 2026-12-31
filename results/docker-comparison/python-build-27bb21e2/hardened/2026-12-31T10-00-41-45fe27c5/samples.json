@@ -1,0 +1,1422 @@
+[
+  {
+    "scenario": "build",
+    "pair": 1,
+    "resources": {
+      "memory.peak": 21577728,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 176171,
+        "user_usec": 136684,
+        "system_usec": 39486,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "e1f54f9c084cf7d96f395524f7cdc9553c609b12dab623e98f203de028df6a6f",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 3010560,
+      "cpu_ns": 21269000
+    },
+    "after": {
+      "memory_bytes": 2969600,
+      "cpu_ns": 156608000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 100.889,
+      "first_ms": 85.818,
+      "warm_ms": 81.095,
+      "destroy_ms": 36.588
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 2,
+    "resources": {
+      "memory.peak": 21340160,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 183129,
+        "user_usec": 153788,
+        "system_usec": 29341,
+        "nice_usec": 0,
+        "nr_periods": 2,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "53cad9ae7707ac3421e78bf2e256c7a2129438b64f9ed7dde9104dd9c502b2f7",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2850816,
+      "cpu_ns": 24435000
+    },
+    "after": {
+      "memory_bytes": 2891776,
+      "cpu_ns": 162667000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 112.746,
+      "first_ms": 83.65,
+      "warm_ms": 85.4,
+      "destroy_ms": 37.847
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 3,
+    "resources": {
+      "memory.peak": 21364736,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 186589,
+        "user_usec": 153961,
+        "system_usec": 32627,
+        "nice_usec": 0,
+        "nr_periods": 2,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "ec048e12ae6e8b14a9f0b8a2422e8601eec3845c24c0e424d69f47330959a654",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2134016,
+      "cpu_ns": 22185000
+    },
+    "after": {
+      "memory_bytes": 2883584,
+      "cpu_ns": 166430000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 102.342,
+      "first_ms": 93.098,
+      "warm_ms": 87.376,
+      "destroy_ms": 40.223
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 4,
+    "resources": {
+      "memory.peak": 21315584,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 176578,
+        "user_usec": 142466,
+        "system_usec": 34111,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "d9c52cf323a39ed6799e0a6350fdba4308799411d900641b5e7ffaa04676077b",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 9740288,
+      "cpu_ns": 21657000
+    },
+    "after": {
+      "memory_bytes": 2867200,
+      "cpu_ns": 157274000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 102.24,
+      "first_ms": 82.374,
+      "warm_ms": 82.29,
+      "destroy_ms": 41.006
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 5,
+    "resources": {
+      "memory.peak": 20910080,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 185946,
+        "user_usec": 153430,
+        "system_usec": 32515,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 8,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "272f9347b282387d1c9464f65e1d93dbc75f7426736ef27ca8075a154848a49a",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2301952,
+      "cpu_ns": 23657000
+    },
+    "after": {
+      "memory_bytes": 2732032,
+      "cpu_ns": 164511000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 129.375,
+      "first_ms": 84.317,
+      "warm_ms": 86.514,
+      "destroy_ms": 37.532
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 6,
+    "resources": {
+      "memory.peak": 21090304,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 207079,
+        "user_usec": 156060,
+        "system_usec": 51019,
+        "nice_usec": 0,
+        "nr_periods": 4,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 8,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "8b632f7c587e3df80b1c1909631bfa5b19ec2eb2c6704c2fe4c65e2fcfdc0fff",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2887680,
+      "cpu_ns": 23690000
+    },
+    "after": {
+      "memory_bytes": 2908160,
+      "cpu_ns": 186282000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 135.503,
+      "first_ms": 104.33,
+      "warm_ms": 91.77,
+      "destroy_ms": 40.69
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 7,
+    "resources": {
+      "memory.peak": 21393408,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 178073,
+        "user_usec": 148061,
+        "system_usec": 30012,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "f37dca2b1aff15b376333d5befcb7f05e7a1290c2671eb6de1b613860707f5ae",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 9166848,
+      "cpu_ns": 21673000
+    },
+    "after": {
+      "memory_bytes": 2654208,
+      "cpu_ns": 158354000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 103.9,
+      "first_ms": 81.651,
+      "warm_ms": 82.212,
+      "destroy_ms": 34.496
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 8,
+    "resources": {
+      "memory.peak": 21528576,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 177626,
+        "user_usec": 149206,
+        "system_usec": 28420,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "0b14fdb11448f383f04050a6070d9494196623c42e53bddfaf1a985f8dcf31cc",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2916352,
+      "cpu_ns": 21478000
+    },
+    "after": {
+      "memory_bytes": 2760704,
+      "cpu_ns": 156801000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 99.926,
+      "first_ms": 81.054,
+      "warm_ms": 82.15,
+      "destroy_ms": 37.828
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 9,
+    "resources": {
+      "memory.peak": 21221376,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 179359,
+        "user_usec": 148612,
+        "system_usec": 30747,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "5382c352a859a774d521fdea9957e3c048541911b4c54b18fc8a5450b7be3d97",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2928640,
+      "cpu_ns": 21705000
+    },
+    "after": {
+      "memory_bytes": 2695168,
+      "cpu_ns": 159891000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 107.773,
+      "first_ms": 83.742,
+      "warm_ms": 82.505,
+      "destroy_ms": 32.464
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 10,
+    "resources": {
+      "memory.peak": 21458944,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 177003,
+        "user_usec": 148520,
+        "system_usec": 28483,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "e74127aab19ee5711f72098af924ad1df535228aebeef078d64553d09a633692",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2859008,
+      "cpu_ns": 21447000
+    },
+    "after": {
+      "memory_bytes": 2584576,
+      "cpu_ns": 156482000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 99.69,
+      "first_ms": 83.466,
+      "warm_ms": 82.139,
+      "destroy_ms": 36.818
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 11,
+    "resources": {
+      "memory.peak": 21172224,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 176443,
+        "user_usec": 143731,
+        "system_usec": 32711,
+        "nice_usec": 0,
+        "nr_periods": 2,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "68ad39bb1f57e4cd5694b6b269636ec9d5660acc07796c614235b2b6355c9e96",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 8921088,
+      "cpu_ns": 21496000
+    },
+    "after": {
+      "memory_bytes": 2723840,
+      "cpu_ns": 156627000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 102.278,
+      "first_ms": 82.415,
+      "warm_ms": 79.705,
+      "destroy_ms": 32.576
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 12,
+    "resources": {
+      "memory.peak": 21254144,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 172505,
+        "user_usec": 138989,
+        "system_usec": 33515,
+        "nice_usec": 0,
+        "nr_periods": 2,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "8ee24f1aeb05ad91d7078f4f9098fa43353b595306b1449854dfdb2c407908e3",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2203648,
+      "cpu_ns": 20349000
+    },
+    "after": {
+      "memory_bytes": 2441216,
+      "cpu_ns": 152742000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 88.699,
+      "first_ms": 78.089,
+      "warm_ms": 80.968,
+      "destroy_ms": 36.76
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 13,
+    "resources": {
+      "memory.peak": 21311488,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 186452,
+        "user_usec": 154201,
+        "system_usec": 32251,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "a01ebb27b27fcfc000bd1e2ac4bd2fd595715887baf06b4c38134e375df2bf36",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2379776,
+      "cpu_ns": 22490000
+    },
+    "after": {
+      "memory_bytes": 2674688,
+      "cpu_ns": 164722000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 100.386,
+      "first_ms": 80.513,
+      "warm_ms": 89.237,
+      "destroy_ms": 38.928
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 14,
+    "resources": {
+      "memory.peak": 21323776,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 177909,
+        "user_usec": 150616,
+        "system_usec": 27292,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "950853eca4d4fedf3c2abaf4d9a3df53ba0d8b65b82e827c963db2daf9612e9b",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 6590464,
+      "cpu_ns": 23271000
+    },
+    "after": {
+      "memory_bytes": 3141632,
+      "cpu_ns": 158897000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 104.777,
+      "first_ms": 81.369,
+      "warm_ms": 80.962,
+      "destroy_ms": 37.406
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 15,
+    "resources": {
+      "memory.peak": 21286912,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 182058,
+        "user_usec": 149406,
+        "system_usec": 32651,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "15b7c1a53bdfb5c56e1efb1f0e60bce536e9ceb3492c9ce931eb11ced9b09155",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2289664,
+      "cpu_ns": 21125000
+    },
+    "after": {
+      "memory_bytes": 3080192,
+      "cpu_ns": 161328000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 99.975,
+      "first_ms": 84.887,
+      "warm_ms": 82.483,
+      "destroy_ms": 38.285
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 16,
+    "resources": {
+      "memory.peak": 21311488,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 171798,
+        "user_usec": 139074,
+        "system_usec": 32723,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "94476e5caf8f4a5a52c9aca741895d8aa7c3eed496e448980cb33ff18b61ce56",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2412544,
+      "cpu_ns": 21223000
+    },
+    "after": {
+      "memory_bytes": 3129344,
+      "cpu_ns": 152202000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 101.283,
+      "first_ms": 80.321,
+      "warm_ms": 79.349,
+      "destroy_ms": 34.592
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 17,
+    "resources": {
+      "memory.peak": 21680128,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 175751,
+        "user_usec": 143350,
+        "system_usec": 32401,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "d312a82ab98b486862a969f537f29ea6f525ae8ab13bff128f8a49e10a09ece5",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2871296,
+      "cpu_ns": 21401000
+    },
+    "after": {
+      "memory_bytes": 2813952,
+      "cpu_ns": 155490000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 102.403,
+      "first_ms": 79.106,
+      "warm_ms": 83.339,
+      "destroy_ms": 47.389
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 18,
+    "resources": {
+      "memory.peak": 21368832,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 180083,
+        "user_usec": 151070,
+        "system_usec": 29013,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "00c9e3391fdeb5be09a1cd256ba2a8e4fa12ced063b36310afcf09b029b1e127",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2076672,
+      "cpu_ns": 23228000
+    },
+    "after": {
+      "memory_bytes": 2924544,
+      "cpu_ns": 160376000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 107.582,
+      "first_ms": 83.304,
+      "warm_ms": 88.501,
+      "destroy_ms": 36.048
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 19,
+    "resources": {
+      "memory.peak": 21254144,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 183141,
+        "user_usec": 140877,
+        "system_usec": 42263,
+        "nice_usec": 0,
+        "nr_periods": 2,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "90c3fe82fa6d2b2f60bfcff01dde014e9c15b08e66edab48a24dfda202284200",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 2916352,
+      "cpu_ns": 22504000
+    },
+    "after": {
+      "memory_bytes": 2621440,
+      "cpu_ns": 162700000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 112.135,
+      "first_ms": 85.609,
+      "warm_ms": 85.304,
+      "destroy_ms": 36.565
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  },
+  {
+    "scenario": "build",
+    "pair": 20,
+    "resources": {
+      "memory.peak": 21053440,
+      "memory.max": 1073741824,
+      "memory.events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0,
+        "sock_throttled": 0
+      },
+      "cpu.max": "200000 100000",
+      "cpu.stat": {
+        "usage_usec": 175746,
+        "user_usec": 139175,
+        "system_usec": 36571,
+        "nice_usec": 0,
+        "nr_periods": 3,
+        "nr_throttled": 0,
+        "throttled_usec": 0,
+        "nr_bursts": 0,
+        "burst_usec": 0
+      },
+      "pids.max": 64,
+      "pids.current": 3,
+      "pids.peak": 7,
+      "pids.events": {
+        "max": 0
+      }
+    },
+    "containment": null,
+    "deadline_exceeded": null,
+    "recovery": null,
+    "session_id": "03e9efeba36f21d0deaed4d6a8c8d801b5c3361cc818281e2cdda7cb30486624",
+    "settings": {
+      "Memory": 1073741824,
+      "NanoCpus": 2000000000,
+      "CpuQuota": 0,
+      "PidsLimit": 64,
+      "NetworkMode": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "SecurityOpt": [
+        "no-new-privileges"
+      ],
+      "Privileged": false
+    },
+    "idle": {
+      "memory_bytes": 9388032,
+      "cpu_ns": 20386000
+    },
+    "after": {
+      "memory_bytes": 2269184,
+      "cpu_ns": 156516000
+    },
+    "isolation": null,
+    "measurements": {
+      "start_ms": 101.201,
+      "first_ms": 79.61,
+      "warm_ms": 83.555,
+      "destroy_ms": 36.939
+    },
+    "orphan_at_2s": null,
+    "removed": true,
+    "errors": []
+  }
+]
